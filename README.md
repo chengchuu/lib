@@ -4,11 +4,14 @@
 <!-- omit from toc -->
 ## Table of Contents
 
-- [jQuery](#jquery)
 - [Bootstrap 3.x](#bootstrap-3x)
 - [Bootstrap 5.x](#bootstrap-5x)
+- [Bootstrap Icons](#bootstrap-icons)
 - [Vue 2.x](#vue-2x)
+- [Vue 3.x](#vue-3x)
+- [React](#react)
 - [Vuex](#vuex)
+- [jQuery](#jquery)
 - [Layer](#layer)
 - [Swiper](#swiper)
 - [Lodash](#lodash)
@@ -31,24 +34,6 @@ git clone https://github.com/chengchuu/lib.git
 
 <!-- Official - Begin -->
 
-## jQuery
-
-链接:
-
-- v1.9.1: <https://i.mazey.net/lib/jquery/1.9.1/jquery.min.js>
-- v2.1.1: <https://i.mazey.net/lib/jquery/2.1.1/jquery.min.js>
-- v3.1.1: <https://i.mazey.net/lib/jquery/3.1.1/jquery.min.js>
-
-代码:
-
-```html
-<script type="text/javascript" src="//i.mazey.net/lib/jquery/2.1.1/jquery.min.js"></script>
-```
-
-英文官方文档: <https://api.jquery.com/>
-
-中文非官方文档: <https://jquery.cuishifeng.cn/>
-
 ## Bootstrap 3.x
 
 CSS 链接: <https://i.mazey.net/lib/bootstrap/3.4.1/css/bootstrap.min.css>
@@ -68,30 +53,73 @@ JavaScript 链接: <https://i.mazey.net/lib/bootstrap/3.4.1/js/bootstrap.min.js>
 
 ## Bootstrap 5.x
 
-CSS 链接: <https://i.mazey.net/lib/bootstrap/5.3.8/css/bootstrap.min.css>
+CSS 链接: <https://i.mazey.net/lib/bootstrap/5.3.9/css/bootstrap.min.css>
 
-JavaScript 链接: <https://i.mazey.net/lib/bootstrap/5.3.8/js/bootstrap.bundle.min.js>
+JavaScript 链接: <https://i.mazey.net/lib/bootstrap/5.3.9/js/bootstrap.bundle.min.js>
 
 代码:
 
 ```html
-<link type="text/css" href="//i.mazey.net/lib/bootstrap/5.3.8/css/bootstrap.min.css" rel="stylesheet" />
-<script type="text/javascript" src="//i.mazey.net/lib/bootstrap/5.3.8/js/bootstrap.bundle.min.js"></script>
+<link type="text/css" href="//i.mazey.net/lib/bootstrap/5.3.9/css/bootstrap.min.css" rel="stylesheet" />
+<script type="text/javascript" src="//i.mazey.net/lib/bootstrap/5.3.9/js/bootstrap.bundle.min.js"></script>
 ```
 
 英文官方文档: <https://getbootstrap.com/docs/5.3/>
 
-## Vue 2.x
+## Bootstrap Icons
 
-链接: <https://i.mazey.net/lib/vue/2.6.12/vue.min.js>
+CSS 链接: <https://i.mazey.net/lib/bootstrap-icons/1.13.2/font/bootstrap-icons.min.css>
 
 代码:
 
 ```html
-<script type="text/javascript" src="//i.mazey.net/lib/vue/2.6.12/vue.min.js"></script>
+<link type="text/css" href="//i.mazey.net/lib/bootstrap-icons/1.13.2/font/bootstrap-icons.min.css" rel="stylesheet" />
+<i class="bi bi-alarm" aria-hidden="true"></i>
+```
+
+官方文档: <https://icons.getbootstrap.com/>
+
+## Vue 2.x
+
+链接:
+
+- v2.6.12: <https://i.mazey.net/lib/vue/2.6.12/vue.min.js>
+- v2.7.16: <https://i.mazey.net/lib/vue/2.7.16/vue.min.js>
+
+代码:
+
+```html
+<script type="text/javascript" src="//i.mazey.net/lib/vue/2.7.16/vue.min.js"></script>
 ```
 
 官方文档: <https://v2.cn.vuejs.org/>
+
+## Vue 3.x
+
+链接: <https://i.mazey.net/lib/vue/3.5.48/vue.global.prod.js>
+
+代码:
+
+```html
+<script type="text/javascript" src="//i.mazey.net/lib/vue/3.5.48/vue.global.prod.js"></script>
+```
+
+官方文档: <https://cn.vuejs.org/>
+
+## React
+
+React 链接: <https://i.mazey.net/lib/react/19.3.1/react.production.min.js>
+
+ReactDOM 链接: <https://i.mazey.net/lib/react/19.3.1/react-dom.production.min.js>
+
+代码:
+
+```html
+<script type="text/javascript" src="//i.mazey.net/lib/react/19.3.1/react.production.min.js"></script>
+<script type="text/javascript" src="//i.mazey.net/lib/react/19.3.1/react-dom.production.min.js"></script>
+```
+
+官方文档: <https://react.dev/>
 
 ## Vuex
 
@@ -104,6 +132,24 @@ JavaScript 链接: <https://i.mazey.net/lib/bootstrap/5.3.8/js/bootstrap.bundle.
 ```
 
 官方文档: <https://v3.vuex.vuejs.org/zh/>
+
+## jQuery
+
+链接:
+
+- v1.9.1: <https://i.mazey.net/lib/jquery/1.9.1/jquery.min.js>
+- v2.1.1: <https://i.mazey.net/lib/jquery/2.1.1/jquery.min.js>
+- v3.1.1: <https://i.mazey.net/lib/jquery/3.1.1/jquery.min.js>
+
+代码:
+
+```html
+<script type="text/javascript" src="//i.mazey.net/lib/jquery/2.1.1/jquery.min.js"></script>
+```
+
+英文官方文档: <https://api.jquery.com/>
+
+中文非官方文档: <https://jquery.cuishifeng.cn/>
 
 ## Layer
 
@@ -133,15 +179,21 @@ Mobile 链接: <https://i.mazey.net/lib/layer/mobile/layer.js>
 
 ## Swiper
 
-CSS 链接: <https://i.mazey.net/lib/swiper/9.3.2/swiper.min.css>
+CSS 链接:
 
-JavaScript 链接: <https://i.mazey.net/lib/swiper/9.3.2/swiper.min.js>
+- v9.3.2: <https://i.mazey.net/lib/swiper/9.3.2/swiper.min.css>
+- v14.5.0: <https://i.mazey.net/lib/swiper/14.5.0/swiper.min.css>
+
+JavaScript 链接:
+
+- v9.3.2: <https://i.mazey.net/lib/swiper/9.3.2/swiper.min.js>
+- v14.5.0: <https://i.mazey.net/lib/swiper/14.5.0/swiper.min.js>
 
 代码:
 
 ```html
-<link type="text/css" href="//i.mazey.net/lib/swiper/9.3.2/swiper.min.css" rel="stylesheet" />
-<script type="text/javascript" src="//i.mazey.net/lib/swiper/9.3.2/swiper.min.js"></script>
+<link type="text/css" href="//i.mazey.net/lib/swiper/14.5.0/swiper.min.css" rel="stylesheet" />
+<script type="text/javascript" src="//i.mazey.net/lib/swiper/14.5.0/swiper.min.js"></script>
 ```
 
 官方文档: <https://swiperjs.com/get-started>
@@ -174,12 +226,15 @@ JavaScript 链接: <https://i.mazey.net/lib/swiper/9.3.2/swiper.min.js>
 
 ## vConsole
 
-JavaScript 链接: <https://i.mazey.net/lib/vconsole/3.15.0/vconsole.min.js>
+JavaScript 链接:
+
+- v3.15.0: <https://i.mazey.net/lib/vconsole/3.15.0/vconsole.min.js>
+- v3.15.1: <https://i.mazey.net/lib/vconsole/3.15.1/vconsole.min.js>
 
 代码:
 
 ```html
-<script src="//i.mazey.net/lib/vconsole/3.15.0/vconsole.min.js"></script>
+<script src="//i.mazey.net/lib/vconsole/3.15.1/vconsole.min.js"></script>
 <script>
   // VConsole will be exported to `window.VConsole` by default.
   if (window.VConsole) {
